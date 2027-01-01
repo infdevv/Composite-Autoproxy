@@ -1,6 +1,6 @@
 # High-Quality Proxy List
-# Updated: 2027-01-01 18:04:35
-# Total unique proxies: 2633
+# Updated: 2027-01-01 23:56:35
+# Total unique proxies: 2572
 # Sources: 18 URLs
 
 # Sources used:
